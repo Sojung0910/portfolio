@@ -168,7 +168,7 @@ section.alt{background:var(--bg-2)}
 .bars .v{text-align:right;color:var(--sub)}
 .bars li.top .v,.bars li.top .n{color:var(--navy);font-weight:700}
 .donut-wrap{display:flex;gap:24px;align-items:center}
-.donut{width:150px;height:150px;border-radius:50%;flex:none;position:relative;background:conic-gradient(var(--navy) 0 40%,var(--blue) 0 60%,#6f93e8 0 80%,#a9c0f2 0 90%,#d6e1f8 0 100%)}
+.donut{width:150px;height:150px;border-radius:50%;flex:none;position:relative;background:conic-gradient(var(--navy) 0 40%,var(--blue) 0 60%,#7795CB 0 80%,#A5B9DF 0 90%,#D5E0F2 0 100%)}
 .donut::after{content:"재원\A구성";white-space:pre;position:absolute;inset:34px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:700;color:var(--navy);line-height:1.3}
 .legend li{list-style:none;display:flex;align-items:center;gap:8px;font-size:13px;padding:3px 0}
 .legend i{width:10px;height:10px;border-radius:3px;flex:none}
@@ -198,7 +198,7 @@ section.alt{background:var(--bg-2)}
 .bep .seats i{aspect-ratio:1;border-radius:2px;background:var(--bg-2)}
 .bep .seats i.s{background:var(--blue-line)}
 .bep .seats i.p{background:var(--blue)}
-.bep .seats i.m{background:#7d9ae6}
+.bep .seats i.m{background:#7795CB}
 .insight{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
 .insight .k{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--blue)}
 .insight p{font-size:14.5px;color:var(--sub);margin-top:6px}
@@ -293,6 +293,21 @@ section.alt{background:var(--bg-2)}
   .cover-body{padding-top:48px;padding-bottom:48px}
   .btn{flex:1;justify-content:center;padding:14px 16px;font-size:14px}
 }
+
+/* Editorial design system */
+:root{--navy:#172B4D;--navy-2:#263E63;--blue:#2854B8;--blue-soft:#EAF0FA;--blue-line:#BBCDE8;--ink:#20242B;--sub:#596473;--line:#D9DFE8;--bg:#faf9f5;--bg-2:#F0F2F6;--max:1200px}
+body{font-size:16px;line-height:1.75;letter-spacing:-.012em;background:var(--bg)}
+.wrap{padding-inline:48px} .eyebrow,.tag,.k,.cat{letter-spacing:.11em;font-weight:600} .num{font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.035em}
+nav{background:var(--bg);backdrop-filter:none} nav .wrap{height:66px}.brand{font-weight:650}.menu{gap:20px}.menu a{padding:8px 0;border-radius:0;border-bottom:1px solid transparent}.menu a:hover,.menu a.on{background:none;border-color:var(--blue);font-weight:500}.progress{height:2px}
+.cover{background:var(--bg);color:var(--ink);min-height: min(850px,100svh);border-bottom:1px solid var(--line)}.cover::before{display:none}.cover-top{padding-top:32px;padding-bottom:22px;border-bottom:1px solid var(--line);color:var(--sub)}.cover-top b{color:var(--ink);font-size:19px;font-weight:650}.cover-nav{gap:24px}.cover-nav a{border:0;border-radius:0;padding:4px 0;color:var(--sub);font-weight:500}.cover-nav a:hover{background:none;color:var(--blue);text-decoration:underline}.cover-body{padding-top:76px;padding-bottom:72px}.cover-body>div{width:100%}.cover-label{color:var(--blue);font-size:15px;font-weight:500}.cover-label::before{width:36px;height:1px;background:var(--blue)}
+.cover h1{font-size:clamp(38px,5.6vw,76px);font-weight:600;line-height:1.18;letter-spacing:-.065em;margin-top:28px}.cover h1 .line1{font-size:inherit;white-space:normal}.cover h1 .line1 em{color:var(--blue)!important}.cover h1 .then{font-size:clamp(23px,3.1vw,42px);font-weight:400;color:#000;margin-top:18px;letter-spacing:-.045em}.cover h1 .then em{color:var(--blue)}.cover-proof{border-color:var(--line);margin-top:62px;grid-template-columns:1.5fr 1fr 1fr 1fr}.cover-proof div{padding:22px 16px 0 0}.cover-proof b,.cover-proof div:first-child b{color:var(--navy);font-weight:550;font-size:clamp(24px,3vw,39px)}.cover-proof span,.cover-foot,.mail-text{color:var(--sub)}.mail-text .mail-addr{color:inherit}.cover-foot{border-top:1px solid var(--line);padding-top:18px;padding-bottom:22px}.cover-foot .scroll{animation:none}.btn{border-radius:2px;font-weight:550;padding:12px 20px}.cover .btn-primary{background:var(--navy);color:white}.cover .btn-primary:hover{background:var(--blue)}.cover .btn-ghost{color:var(--navy);border-color:var(--line)}.cover .btn-ghost:hover{background:var(--blue-soft)}
+.hero{padding:100px 0 88px}.hero h1,.sec-head h2,.proj-top h2,.closing h2{font-weight:600;letter-spacing:-.05em}.hero h1{font-size:clamp(32px,4.5vw,55px)}.hero p.lead{max-width:850px}.stats{border-top:1px solid var(--navy);margin-top:48px}.stat b{font-weight:550}.flow{gap:28px;margin-top:44px}.flow a{border:0;border-top:1px solid var(--line);border-radius:0;padding:18px 0}.flow a:hover{transform:none;box-shadow:none}.flow a:not(:last-child)::after{display:none}.flow h3{font-weight:600}
+section.block{padding:100px 0}.sec-head{grid-template-columns:180px 1fr;gap:32px;margin-bottom:48px}.sec-head h2{font-size:clamp(28px,3.5vw,43px)}.resume{gap:32px 48px}.card{background:transparent;border:0;border-top:1px solid var(--navy);border-radius:0;padding:20px 0 8px;min-width:0}.card h3{font-size:20px;font-weight:600;border:0;display:flex;flex-direction:row-reverse;justify-content:space-between;margin-bottom:8px;padding-bottom:8px}.card h3 i{font-size:11px;font-weight:500}.rows li{padding:12px 0;border-bottom:1px solid var(--line)}.rows b,.certs b{font-weight:600}.rows small{font-size:14px}.rows .hl{font-weight:600}.certs li{grid-template-columns:1.2fr 1.3fr 110px 1.2fr;padding:16px 0}.certs li.main b::before{display:none}.certs .dt{font-weight:500}.etc{border:0}
+.proj-top{grid-template-columns:1fr 340px;gap:56px}.tag{background:none;color:var(--blue);padding:0;border-radius:0}.tag em{color:var(--sub)}.proj-top h2{font-size:clamp(30px,4.2vw,51px)}.proj-top .one{font-size:17px}.meta{border-top:1px solid var(--navy)}.meta dd{font-weight:500}.steps{gap:30px}.step{border-top:1px solid var(--line);padding-top:20px}.step.key{border-top:1px solid var(--blue)}.step h4{font-weight:600}.step p,.step li{font-size:15px;line-height:1.75}.panel{background:transparent;border:0;border-top:1px solid var(--navy);border-bottom:1px solid var(--line);border-radius:0;padding:28px 0}.panel-head h4{font-size:18px;font-weight:600}.kpis{gap:0;border-block:1px solid var(--line)}.kpi,.kpi.main{background:transparent;border-radius:0;padding:20px 18px;border-right:1px solid var(--line)}.kpi:last-child{border-right:0}.kpi.main span,.kpi span{color:var(--sub)}.kpi.main b,.kpi b{color:var(--navy);font-weight:550;font-size:clamp(23px,2.7vw,34px)}.kpi.main b{color:var(--blue)}.bars .t,.ba .row .t{border-radius:0;background:#E3E8F0;height:8px}.bars .f,.ba .row .f{border-radius:0;transition:none}.donut{background:conic-gradient(var(--navy) 0 40%,var(--blue) 0 60%,#7795CB 0 80%,#A5B9DF 0 90%,#D5E0F2 0 100%)}.donut::after{background:var(--bg)}.legend i,.bep .seats i,.bep-note i{border-radius:0}.bep .seats i.m{background:#7795CB}.result{background:transparent;color:var(--ink);border-radius:0;border-left:3px solid var(--blue);padding:12px 24px;gap:30px}.result .big{color:var(--blue);font-weight:600;font-size:27px}.result p,.result p b{color:var(--ink)}.formula>div,.vs>div{border-radius:0;background:transparent;border:0;border-top:1px solid var(--line);padding:14px 0}.formula .after,.vs>div.after{background:transparent;border:0;border-top:1px solid var(--blue)}.pipe{gap:20px}.pipe>div,.pipe>div:first-child,.pipe>div:last-child{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;margin:0;padding:18px 0}.pipe>div:last-child{border-top-color:var(--blue)}.pipe>div:last-child *{color:var(--ink)!important}.pipe>div:last-child .k{color:var(--blue)!important}
+.filters{gap:24px;border-bottom:1px solid var(--line)}.filters button,.filters button.on{border:0;border-bottom:2px solid transparent;background:none;color:var(--sub);border-radius:0;padding:10px 0}.filters button.on{color:var(--navy);border-bottom-color:var(--blue)}.grid{gap:30px}.mini{background:transparent;border:0;border-top:1px solid var(--navy);border-radius:0;padding:20px 0}.mini:hover{box-shadow:none;border-color:var(--blue)}.mini h4{font-weight:600;font-size:19px}.mini p{font-size:15px}.mini .out{font-weight:500}.closing{padding:100px 0 48px;background:var(--navy)}.closing p{white-space:normal;color:#D0DCEF}.closing .eyebrow{color:#BBCDE8!important}.closing .mail-text{color:#D0DCEF}.closing .mail-addr{color:white}.contact{margin-top:64px;color:#D0DCEF}.toast{border-radius:2px;box-shadow:none}.rv{opacity:1;transform:none;transition:none}a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+@media(max-width:900px){.wrap{padding-inline:28px}.sec-head,.proj-top,.two{grid-template-columns:1fr;gap:24px}.menu{display:flex;overflow-x:auto;white-space:nowrap;gap:16px}.brand span{display:none}.brand{flex:none;margin-right:24px}.cover-nav{gap:14px}.cover{min-height:auto}.resume{gap:24px}.pipe{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.wrap{padding-inline:20px}.cover-top{padding-top:20px}.cover-body{padding-block:54px}.cover h1 .then{font-size:25px}.cover-proof{grid-template-columns:repeat(3,1fr);margin-top:36px}.cover-proof div:first-child{grid-column:1/-1}.cover-proof span{font-size:12px}.hero,section.block,.closing{padding-block:64px}.resume,.grid,.flow,.pipe,.vs,.kpis{grid-template-columns:1fr}.kpi,.kpi.main{border-right:0;border-bottom:1px solid var(--line);padding:14px 0}.kpi:last-child{border-bottom:0}.certs li{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.certs .no{font-size:11px;overflow-wrap:anywhere}.certs .iss{font-size:12px}.certs .dt{font-size:12px}.result{padding:8px 16px}.filters{gap:16px}.filters button{font-size:13px}.cover-cta{margin-top:28px}.menu a{font-size:12px}.brand{font-size:14px}.panel{padding:20px 0}.bars li{gap:8px}.cover-foot{font-size:11px}}
+
 </style>
 </head>
 <body>
@@ -314,7 +329,7 @@ section.alt{background:var(--bg-2)}
     <div>
       <div class="cover-label">국제적 시각으로 재무 정보를 읽는 인재, 이소정입니다.</div>
       <h1><span class="line1">아이디어에 <em style="color:#9db6ff">원가</em>를 매겼습니다.</span>
-        <span class="then">이제, <em>회사의 숫자</em>에 근거를 더하겠습니다.</span>
+        <span class="then">이제, 회사의 숫자에 <em>근거</em>를 더하겠습니다.</span>
       </h1>
       <div class="cover-proof">
         <div><b class="num">$286,350</b><span>모의 사업안 예산 설계 (한-아세안, 1년차)</span></div>
@@ -325,7 +340,7 @@ section.alt{background:var(--bg-2)}
       <div class="cover-cta">
         <a class="btn btn-primary" href="#p1" data-track="cover_p1">예산 편성 과정 보기 <span aria-hidden="true">→</span></a>
         <button type="button" class="btn btn-ghost copy-mail" data-track="mail_cover">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>메일 보내기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>메일 주소 복사
         </button>
       </div>
       <p class="mail-text">E-mail · <span class="mail-addr"></span></p>
@@ -359,9 +374,9 @@ section.alt{background:var(--bg-2)}
 
     <div class="stats rv">
       <div class="stat"><b class="num">4.21<small>/4.5</small></b><span>학점 (4.5 만점 환산)</span></div>
-      <div class="stat"><b class="num">2<small>개</small></b><span>재경관리사 · 투자자산운용사</span></div>
+      <div class="stat"><b class="num">3<small>개</small></b><span>재경관리사 · 투자자산운용사 · ADsP</span></div>
       <div class="stat"><b class="num">7→40<small>%</small></b><span>공연 마진율 개선</span></div>
-      <div class="stat"><b class="num">1<small>위</small></b><span>YCAFE 사업안 청중평가</span></div>
+      <div class="stat"><b class="num">1<small>위</small></b><span>Y-CAFE 사업안 청중평가</span></div>
     </div>
 
     <div class="flow rv">
@@ -413,7 +428,7 @@ section.alt{background:var(--bg-2)}
         <h3><i>AWARDS</i>수상</h3>
         <ul class="rows">
           <li><span class="d">2022.08</span><div><b>한아시아 청년포럼 국제학술지대회 우수상</b><small>백신 빈부격차 문제 분석·발표</small></div></li>
-          <li><span class="d">2024.11</span><div><b>YCAFE 한-아세안 사업안 청중평가 1위</b><small>외교부 YCAFE · GreenBridge 프로젝트</small></div></li>
+          <li><span class="d">2024.11</span><div><b>Y-CAFE 한-아세안 사업안 청중평가 1위</b><small>외교부 Y-CAFE · GreenBridge 프로젝트</small></div></li>
         </ul>
       </div>
 
@@ -425,7 +440,7 @@ section.alt{background:var(--bg-2)}
           <li><span class="d">2022.09–12</span><div><b>사회과학대학 비상대책위원회</b><small>단과대 SNS 운영 및 <span class="hl">예산안·회계 결과 공개 보고</span></small></div></li>
           <li><span class="d">2023.03–05</span><div><b>컬컴 서포터즈</b><small>영어회화 커뮤니티 홍보 이벤트 기획·운영, <span class="hl">세부 예산 직접 편성·집행</span></small></div></li>
           <li><span class="d">2023.06–08</span><div><b>외교부 제2대 청년사절 · 팀장</b><small>안보리 비상임이사국 진출 홍보, 팀 <span class="hl">활동 경비·증빙 취합 및 정산 관리</span></small></div></li>
-          <li><span class="d">2024.10–11</span><div><b>외교부 YCAFE</b><small>아세안 학생들과 한-아세안 사업 기획, <span class="hl">모의 사업안 예산 설계</span> 및 최종 발표</small></div></li>
+          <li><span class="d">2024.10–11</span><div><b>외교부 Y-CAFE</b><small>아세안 학생들과 한-아세안 사업 기획, <span class="hl">모의 사업안 예산 설계</span> 및 최종 발표</small></div></li>
           <li><span class="d">2024.09–12<br>2026.03–현재</span><div><b>라임라이트 연극동아리 · 총무</b><small>공연 제작비·회비 관리, <span class="hl">손익분기 기반 예산 운영</span></small></div></li>
         </ul>
         <p class="etc">그 외 · 조선일보 ALC 서포터즈 (2023.05–06) · KrIGF 서포터즈 (2023.06–07)</p>
@@ -434,11 +449,12 @@ section.alt{background:var(--bg-2)}
       <div class="card wide card-cert rv">
         <h3><i>CERTIFICATES</i>자격 · 어학</h3>
         <ul class="certs">
-          <li class="main"><b>재경관리사</b><span class="iss">삼일회계법인</span><span class="dt num">2025.12</span><span class="no num">No. 0-121-00252</span></li>
-          <li class="main"><b>투자자산운용사</b><span class="iss">한국금융투자협회</span><span class="dt num">2025.10</span><span class="no num">No. 25-018970</span></li>
-          <li class=""><b>컴퓨터활용능력 2급</b><span class="iss">대한상공회의소</span><span class="dt num">2026.10</span><span class="no num">No. 26-K9-075956</span></li>
-          <li class=""><b>TOEIC 910</b><span class="iss">YBM</span><span class="dt num">2025.10</span><span class="no num">No. 139792</span></li>
-          <li class=""><b>OPIc IH</b><span class="iss">OPIc</span><span class="dt num">2026.03</span><span class="no num">No. 2A3971603698</span></li>
+          <li class="main"><b>재경관리사</b><span class="iss">삼일회계법인</span><span class="dt num">2025.12.26</span><span class="no num">No. 0-121-00252</span></li>
+          <li class="main"><b>투자자산운용사</b><span class="iss">한국금융투자협회</span><span class="dt num">2025.10.19</span><span class="no num">No. 25-018970</span></li>
+          <li class=""><b>컴퓨터활용능력 2급</b><span class="iss">대한상공회의소</span><span class="dt num">2026.10.20</span><span class="no num">No. 26-K9-075956</span></li>
+          <li class="main"><b>ADsP</b><span class="iss">한국데이터산업진흥원장</span><span class="dt num">2026.11.20</span><span class="no num">No. ADsP-051006001</span></li>
+          <li class=""><b>TOEIC 910</b><span class="iss">YBM</span><span class="dt num">2025.10.26</span><span class="no num">No. 139792</span></li>
+          <li class=""><b>OPIc IH</b><span class="iss">OPIc</span><span class="dt num">2026.03.17</span><span class="no num">No. 2A3971603698</span></li>
         </ul>
       </div>
     </div>
@@ -455,7 +471,7 @@ section.alt{background:var(--bg-2)}
         <p class="one">아이디어가 아닌, <b>비용 근거와 효율성을 갖춘 사업</b>으로 설계했습니다.</p>
       </div>
       <dl class="meta rv">
-        <div><dt>주관</dt><dd>외교부 YCAFE</dd></div>
+        <div><dt>주관</dt><dd>외교부 Y-CAFE</dd></div>
         <div><dt>기간</dt><dd class="num">2024.10.20 – 11.08 (3주)</dd></div>
         <div><dt>팀</dt><dd>한국·아세안 학생 다국적 팀</dd></div>
         <div><dt>역할</dt><dd>사업 예산안 편성 · 최종 발표</dd></div>
@@ -483,9 +499,9 @@ section.alt{background:var(--bg-2)}
             <ul class="legend">
               <li><i style="background:var(--navy)"></i>한-아세안 협력기금<b>40%</b></li>
               <li><i style="background:var(--blue)"></i>World Bank<b>20%</b></li>
-              <li><i style="background:#6f93e8"></i>ADB<b>20%</b></li>
-              <li><i style="background:#a9c0f2"></i>정부 재원<b>10%</b></li>
-              <li><i style="background:#d6e1f8"></i>산업계 후원<b>10%</b></li>
+              <li><i style="background:#7795CB"></i>ADB<b>20%</b></li>
+              <li><i style="background:#A5B9DF"></i>정부 재원<b>10%</b></li>
+              <li><i style="background:#D5E0F2"></i>산업계 후원<b>10%</b></li>
             </ul>
           </div>
         </div>
@@ -552,7 +568,7 @@ section.alt{background:var(--bg-2)}
           <div class="bep"><div class="seats" id="seats" role="img" aria-label="총 240석. 개선 후 손익분기 143석, 개선 전 손익분기 167석, 최종 관객 240명"></div></div>
           <div class="bep-note">
             <span><i style="background:var(--blue-line)"></i>개선 후 손익분기 143석</span>
-            <span><i style="background:#7d9ae6"></i>비용 절감으로 이익 전환된 24석 (144~167)</span>
+            <span><i style="background:#7795CB"></i>비용 절감으로 이익 전환된 24석 (144~167)</span>
             <span><i style="background:var(--blue)"></i>이익 구간 (168~240석)</span>
           </div>
         </div>
@@ -651,7 +667,7 @@ section.alt{background:var(--bg-2)}
       <span>이소정 · 이화여자대학교 정치외교학 · 경영학 복수전공</span>
       <span style="display:flex;gap:10px;flex-wrap:wrap">
         <button type="button" class="btn btn-primary copy-mail" data-track="mail_closing">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>메일 보내기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>메일 주소 복사
         </button>
       </span>
     </div>
@@ -727,6 +743,7 @@ const io=new IntersectionObserver(es=>es.forEach(en=>{
   io.unobserve(en.target);
 }),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.f[data-w]').forEach(f=>f.style.width=f.dataset.w+'%');
 
 const links=[...document.querySelectorAll('#menu a')];
 let maxScroll=0;
